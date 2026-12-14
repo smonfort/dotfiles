@@ -56,6 +56,8 @@ brew "gabrie30/utils/ghorg"
 brew "pre-commit"
 brew "git-delta"
 brew "gh"
+tap "kitlangton/tap", trusted: true
+brew "kitlangton/tap/ghui"
 
 # Browsers
 cask "firefox"
